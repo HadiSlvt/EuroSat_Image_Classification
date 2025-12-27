@@ -1,0 +1,2 @@
+# EuroSat_Image_Classification
+This repository contains an end-to-end deep learning project for **satellite image classification** using the **EuroSat dataset**. Multiple convolutional architectures are implemented and evaluated, including a baseline CNN, tuned CNN, Inception-inspired architecture, ResNet-inspired model, SE-ResNet (SENet), and a SqueezeNet-style lightweight network. The best-performing model is also exported to **ONNX** and evaluated using an ONNX Runtime inference pipeline to compare cross-framework performance.
