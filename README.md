@@ -67,17 +67,16 @@ The **Inception-inspired architecture** achieved the strongest generalization pe
 
 ## Best Model Visualizations
 
-This repository supports inline visualization of the best model's behavior and test performance.  
-Place the following figures under `assets/` with the specified filenames:
+This repository supports inline visualization of the best model's behavior and test performance. 
 
 ### Accuracy Curve
-![Best Model Accuracy](assets/best_model_accuracy.png)
+<div align="center"> <img src="assets/best_model_accuracy.png" alt="Training and Validation Accuracy" width="600"/> <p><b>Figure 1:</b> Training and Validation Accuracy of the Best Model</p> </div>
 
 ### Loss Curve
-![Best Model Loss](assets/best_model_loss.png)
+<div align="center"> <img src="assets/best_model_loss.png" alt="Training and Validation Loss" width="600"/> <p><b>Figure 2:</b> Training and Validation Loss of the Best Model</p> </div>
 
 ### Confusion Matrix
-![Best Model Confusion Matrix](assets/best_model_confusion_matrix.png)
+<div align="center"> <img src="assets/best_model_confusion_matrix.png" alt="Confusion Matrix" width="800"/> <p><b>Figure 3:</b> Confusion Matrix of the Best Model</p> </div>
 
 ---
 
@@ -108,7 +107,7 @@ A minor reduction is expected due to floating-point numerical differences and co
 - Cross-framework deployment through ONNX conversion and ONNX Runtime validation.
 
 ---
-
-## License
-
-This repository is provided for research and academic reference. You may use and adapt it with appropriate attribution.
+**Course:** Deep Learning    
+**University:** Amirkabir University of Technology    
+**Semester:** Fall 2025    
+**Author:** Hadi Salavati
